@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/*.csv
+quarantine/*.csv
+processed/*.parquet
+.DS_Store

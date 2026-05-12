@@ -1,0 +1,5 @@
+[
+    {"customer_id": 2001, "revenue": 8000, "email": "valid@gmail.com"},
+    {"customer_id": 2002, "revenue": 500, "email": "missing_at_sign.com"},
+    {"customer_id": 2003, "revenue": null, "email": "null_rev@yahoo.com"}
+]

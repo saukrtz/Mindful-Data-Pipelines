@@ -1,0 +1,12 @@
+pandas
+pyarrow
+fastparquet
+groq
+python-dotenv
+great_expectations
+ydata-profiling
+scikit-learn
+matplotlib
+langgraph
+langchain
+langchain-openai
